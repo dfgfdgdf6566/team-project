@@ -18,4 +18,4 @@ git clone https://github.com/user/team-project.git
 cd team-project
 pip install -r requirements.txt
 python app.py# team-project
-Привет! Это Таcя. Я сделала свою ветку!
+
