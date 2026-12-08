@@ -4,7 +4,7 @@
 Краткое назначение проекта.
 
 ## Участники
-Дьячкова Т.С.
+Дьячкова Таисья Сергеевна
 Трушкина В.С.
 
 ## Технологии
@@ -18,3 +18,4 @@ git clone https://github.com/user/team-project.git
 cd team-project
 pip install -r requirements.txt
 python app.py# team-project
+
